@@ -35,3 +35,11 @@ Research prototype. Validate individual features and results in a controlled env
 ## Author
 
 [Prathamesh Shelar](https://github.com/pssecurity1233) | Application security and OSINT research
+
+## Contribute
+
+**First task** · Review the responsible-use and privacy documentation for clarity. Keep any examples fictional.
+
+[Check existing issues](https://github.com/pssecurity1233/arcanum-recon/issues) before opening a report. Include the environment, steps to reproduce, expected result and observed result. Omit credentials, personal records and confidential findings.
+
+For a pull request, use a focused branch, describe the change and include the checks you ran. Keep unrelated formatting changes separate.
